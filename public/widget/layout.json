@@ -1,0 +1,22 @@
+{
+  "card": {
+    "containerTotalNum": 4,
+    "textObject": [
+      { "containerID": 1, "containerName": "title", "xPosition": 16, "yPosition": 12, "width": 320, "height": 28, "content": "" },
+      { "containerID": 2, "containerName": "word", "xPosition": 16, "yPosition": 52, "width": 320, "height": 28, "content": "" },
+      { "containerID": 3, "containerName": "meaning", "xPosition": 16, "yPosition": 84, "width": 320, "height": 56, "content": "" },
+      { "containerID": 4, "containerName": "example", "xPosition": 16, "yPosition": 152, "width": 320, "height": 112, "content": "" }
+    ],
+    "imageObject": []
+  },
+  "expanded": {
+    "containerTotalNum": 4,
+    "textObject": [
+      { "containerID": 1, "containerName": "title", "xPosition": 24, "yPosition": 16, "width": 528, "height": 28, "content": "" },
+      { "containerID": 2, "containerName": "word", "xPosition": 24, "yPosition": 64, "width": 528, "height": 28, "content": "" },
+      { "containerID": 3, "containerName": "meaning", "xPosition": 24, "yPosition": 96, "width": 528, "height": 56, "content": "" },
+      { "containerID": 4, "containerName": "example", "xPosition": 24, "yPosition": 164, "width": 528, "height": 112, "content": "" }
+    ],
+    "imageObject": []
+  }
+}

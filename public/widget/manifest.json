@@ -1,0 +1,34 @@
+{
+  "layout": "layout.json",
+  "config": {},
+  "interval": { "seconds": 900 },
+  "data": {
+    "interval": 900,
+    "endpoint": "https://johs3913-crypto.github.io/daily-word-g2/word.json",
+    "request": {
+      "method": "GET",
+      "url": "https://johs3913-crypto.github.io/daily-word-g2/word.json"
+    },
+    "responseMap": {
+      "title": "$.title",
+      "word": "$.word",
+      "meaning": "$.meaning",
+      "example": "$.example"
+    }
+  },
+  "defaultData": {
+    "config": {},
+    "response": {
+      "title": "오늘의 단어",
+      "word": "borrow",
+      "meaning": "[동사] 빌리다",
+      "example": "Can I borrow your pen?"
+    }
+  },
+  "bindings": {
+    "title": { "from": "data.title" },
+    "word": { "from": "data.word" },
+    "meaning": { "from": "data.meaning" },
+    "example": { "from": "data.example" }
+  }
+}

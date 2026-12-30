@@ -1,0 +1,19 @@
+{
+  "name": "daily-word-g2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "today": "node scripts/today.mjs",
+    "build": "npm run today && vite build --base=./",
+    "pack:app": "npm run build && evenhub pack app.json dist -o daily-word.ehpk"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16"
+  },
+  "devDependencies": {
+    "@evenrealities/evenhub-cli": "^0.3.2",
+    "@evenrealities/evenhub-simulator": "^0.9.5",
+    "vite": "^8.4.6"
+  }
+}
