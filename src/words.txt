@@ -1,101 +1,101 @@
-# 단어 | 발음 | 품사 | 뜻 | 예문 | 예문 해석   (하루에 한 줄씩, 위에서 아래로. 끝나면 처음부터 반복)
-borrow | 바로우 | 동사 | 빌리다 | Can I borrow your pen? | 펜 좀 빌릴 수 있을까요?
-available | 어베일러블 | 형용사 | 이용 가능한, 시간이 되는 | Are you available this afternoon? | 오늘 오후에 시간 되세요?
-arrive | 어라이브 | 동사 | 도착하다 | The train arrives at nine. | 기차는 9시에 도착해요.
-confirm | 컨펌 | 동사 | 확인하다, 확정하다 | Please confirm your reservation. | 예약을 확인해 주세요.
-decide | 디사이드 | 동사 | 결정하다 | I can't decide what to eat. | 뭘 먹을지 못 정하겠어요.
-postpone | 포스트폰 | 동사 | 연기하다, 미루다 | We postponed the meeting. | 우리는 회의를 연기했어요.
-quiet | 콰이엇 | 형용사 | 조용한 | This cafe is very quiet. | 이 카페는 아주 조용해요.
-convenient | 컨비니언트 | 형용사 | 편리한 | What time is convenient for you? | 몇 시가 편하세요?
-forget | 포겟 | 동사 | 잊다 | Don't forget your umbrella. | 우산 잊지 마세요.
-improve | 임프루브 | 동사 | 나아지다, 개선하다 | I want to improve my English. | 영어 실력을 키우고 싶어요.
-invite | 인바이트 | 동사 | 초대하다 | They invited us to dinner. | 그들이 우리를 저녁에 초대했어요.
-deadline | 데드라인 | 명사 | 마감 기한 | The deadline is next Friday. | 마감은 다음 주 금요일이에요.
-healthy | 헬시 | 형용사 | 건강한, 건강에 좋은 | I try to eat healthy food. | 건강한 음식을 먹으려고 해요.
-recommend | 레커멘드 | 동사 | 추천하다 | Can you recommend a good book? | 좋은 책 추천해 주실래요?
-nervous | 너버스 | 형용사 | 긴장한, 초조한 | I was nervous before the test. | 시험 전에 긴장했어요.
-appointment | 어포인트먼트 | 명사 | 예약, 약속 | I have a dental appointment. | 치과 예약이 있어요.
-share | 셰어 | 동사 | 나누다, 공유하다 | Let's share a dessert. | 디저트 나눠 먹어요.
-require | 리콰이어 | 동사 | 필요로 하다, 요구하다 | This job requires patience. | 이 일은 인내심이 필요해요.
-dangerous | 데인저러스 | 형용사 | 위험한 | It's dangerous to swim here. | 여기서 수영하면 위험해요.
-opportunity | 아퍼튜너티 | 명사 | 기회 | It was a great opportunity. | 정말 좋은 기회였어요.
-weather | 웨더 | 명사 | 날씨 | The weather is lovely today. | 오늘 날씨가 참 좋네요.
-affect | 어펙트 | 동사 | 영향을 미치다 | Stress can affect your sleep. | 스트레스는 수면에 영향을 줘요.
-repeat | 리피트 | 동사 | 반복하다 | Could you repeat that, please? | 다시 한번 말해 주시겠어요?
-efficient | 이피션트 | 형용사 | 효율적인 | This method is more efficient. | 이 방법이 더 효율적이에요.
-order | 오더 | 동사 | 주문하다 | Are you ready to order? | 주문하시겠어요?
-suggest | 서제스트 | 동사 | 제안하다 | I suggest taking a taxi. | 택시 타는 걸 추천해요.
-heavy | 헤비 | 형용사 | 무거운, 심한 | This box is too heavy. | 이 상자는 너무 무거워요.
-experience | 익스피리언스 | 명사 | 경험 | It was a new experience for me. | 저에겐 새로운 경험이었어요.
-wait | 웨이트 | 동사 | 기다리다 | Please wait a moment. | 잠시만 기다려 주세요.
-purpose | 퍼퍼스 | 명사 | 목적 | What's the purpose of your visit? | 방문 목적이 무엇인가요?
-expensive | 익스펜시브 | 형용사 | 비싼 | That watch is too expensive. | 그 시계는 너무 비싸요.
-attend | 어텐드 | 동사 | 참석하다 | Did you attend the seminar? | 그 세미나에 참석했나요?
-finish | 피니시 | 동사 | 끝내다 | I finished my work early. | 일을 일찍 끝냈어요.
-responsible | 리스판서블 | 형용사 | 책임이 있는 | Who is responsible for this? | 이 일은 누가 담당하나요?
-tired | 타이어드 | 형용사 | 피곤한 | You look tired today. | 오늘 피곤해 보여요.
-replace | 리플레이스 | 동사 | 교체하다, 대신하다 | I need to replace the battery. | 배터리를 교체해야 해요.
-choose | 추즈 | 동사 | 고르다 | Choose the one you like. | 마음에 드는 걸 고르세요.
-schedule | 스케줄 | 명사 | 일정 | My schedule is full this week. | 이번 주는 일정이 꽉 찼어요.
-explain | 익스플레인 | 동사 | 설명하다 | Can you explain it again? | 다시 설명해 주실래요?
-reduce | 리듀스 | 동사 | 줄이다 | We need to reduce costs. | 우리는 비용을 줄여야 해요.
-delicious | 딜리셔스 | 형용사 | 맛있는 | The soup was delicious. | 수프가 맛있었어요.
-patient | 페이션트 | 형용사 | 참을성 있는 | Please be patient with me. | 조금만 참고 기다려 주세요.
-return | 리턴 | 동사 | 돌아오다, 반납하다 | I'd like to return this shirt. | 이 셔츠를 반품하고 싶어요.
-delay | 딜레이 | 명사 | 지연 | Sorry for the delay. | 늦어져서 죄송합니다.
-hungry | 헝그리 | 형용사 | 배고픈 | I'm not hungry yet. | 아직 배고프지 않아요.
-compare | 컴페어 | 동사 | 비교하다 | Compare the prices first. | 먼저 가격을 비교해 보세요.
-listen | 리슨 | 동사 | 듣다 | I listen to music on the bus. | 버스에서 음악을 들어요.
-avoid | 어보이드 | 동사 | 피하다 | I avoid coffee at night. | 밤에는 커피를 피해요.
-useful | 유스풀 | 형용사 | 유용한 | This app is really useful. | 이 앱은 정말 유용해요.
-expect | 익스펙트 | 동사 | 예상하다, 기대하다 | I didn't expect to see you. | 당신을 볼 줄 몰랐어요.
-travel | 트래블 | 동사 | 여행하다 | She loves to travel alone. | 그 사람은 혼자 여행하는 걸 좋아해요.
-increase | 인크리스 | 동사 | 증가하다, 늘리다 | Sales increased last month. | 지난달에 매출이 늘었어요.
-worry | 워리 | 동사 | 걱정하다 | Don't worry about it. | 그건 걱정하지 마세요.
-familiar | 퍼밀리어 | 형용사 | 익숙한, 친숙한 | Your name sounds familiar. | 성함이 낯익네요.
-clean | 클린 | 형용사 | 깨끗한 | The hotel room was clean. | 호텔 방이 깨끗했어요.
-manage | 매니지 | 동사 | 관리하다, 해내다 | I managed to finish on time. | 겨우 제시간에 끝냈어요.
-help | 헬프 | 동사 | 돕다 | Could you help me for a second? | 잠깐 도와주실래요?
-prefer | 프리퍼 | 동사 | 더 좋아하다 | I prefer tea to coffee. | 커피보다 차를 더 좋아해요.
-early | 얼리 | 부사 | 일찍 | I woke up early this morning. | 오늘 아침에 일찍 일어났어요.
-necessary | 네서세리 | 형용사 | 필요한 | Is it necessary to book? | 예약이 꼭 필요한가요?
-neighbor | 네이버 | 명사 | 이웃 | My neighbor has two dogs. | 제 이웃은 개를 두 마리 키워요.
-provide | 프로바이드 | 동사 | 제공하다 | The hotel provides breakfast. | 그 호텔은 아침을 제공해요.
-remember | 리멤버 | 동사 | 기억하다 | I can't remember his name. | 그 남자 이름이 기억 안 나요.
-solution | 설루션 | 명사 | 해결책 | We found a simple solution. | 간단한 해결책을 찾았어요.
-busy | 비지 | 형용사 | 바쁜 | Are you busy right now? | 지금 바쁘세요?
-contact | 칸택트 | 동사 | 연락하다 | Contact me by email. | 이메일로 연락 주세요.
-weekend | 위켄드 | 명사 | 주말 | How was your weekend? | 주말 어떻게 보냈어요?
-realize | 리얼라이즈 | 동사 | 깨닫다 | I realized my mistake. | 제 실수를 깨달았어요.
-famous | 페이머스 | 형용사 | 유명한 | This town is famous for its bread. | 이 마을은 빵으로 유명해요.
-attach | 어태치 | 동사 | 첨부하다, 붙이다 | I attached the file. | 파일을 첨부했습니다.
-practice | 프랙티스 | 동사 | 연습하다 | I practice English every day. | 매일 영어를 연습해요.
-consider | 컨시더 | 동사 | 고려하다 | Please consider our offer. | 저희 제안을 고려해 주세요.
-lose | 루즈 | 동사 | 잃어버리다, 지다 | I lost my wallet yesterday. | 어제 지갑을 잃어버렸어요.
-specific | 스퍼시픽 | 형용사 | 구체적인 | Can you be more specific? | 좀 더 구체적으로 말해 주실래요?
-careful | 케어풀 | 형용사 | 조심하는 | Be careful on the stairs. | 계단에서 조심하세요.
-complain | 컴플레인 | 동사 | 불평하다 | He never complains about work. | 그 남자는 일 불평을 절대 안 해요.
-answer | 앤서 | 동사 | 대답하다 | Nobody answered the phone. | 아무도 전화를 안 받았어요.
-agree | 어그리 | 동사 | 동의하다 | I agree with you. | 당신 말에 동의해요.
-problem | 프라블럼 | 명사 | 문제 | There's a small problem. | 작은 문제가 있어요.
-achieve | 어치브 | 동사 | 달성하다, 이루다 | She achieved her goal. | 그 사람은 목표를 이뤘어요.
-cancel | 캔슬 | 동사 | 취소하다 | I'd like to cancel my order. | 주문을 취소하고 싶어요.
-various | 베리어스 | 형용사 | 다양한 | They sell various kinds of tea. | 그곳은 여러 종류의 차를 팔아요.
-comfortable | 컴퍼터블 | 형용사 | 편안한 | These shoes are comfortable. | 이 신발은 편해요.
-approve | 어프루브 | 동사 | 승인하다 | My boss approved the plan. | 상사가 그 계획을 승인했어요.
-visit | 비짓 | 동사 | 방문하다 | I visit my parents on Sundays. | 일요일마다 부모님을 찾아봬요.
-remind | 리마인드 | 동사 | 상기시키다 | Remind me to call him. | 그 남자에게 전화하라고 알려 줘요.
-crowded | 크라우디드 | 형용사 | 붐비는 | The subway was crowded. | 지하철이 붐볐어요.
-prevent | 프리벤트 | 동사 | 막다, 예방하다 | Masks help prevent colds. | 마스크는 감기 예방에 도움이 돼요.
-save | 세이브 | 동사 | 저축하다, 아끼다 | This will save us time. | 이러면 시간이 절약될 거예요.
-opinion | 어피니언 | 명사 | 의견 | What's your opinion on this? | 이것에 대한 의견은 어떠세요?
-fix | 픽스 | 동사 | 고치다 | Can you fix this computer? | 이 컴퓨터 고칠 수 있어요?
-temporary | 템퍼레리 | 형용사 | 일시적인, 임시의 | This is a temporary solution. | 이건 임시 해결책이에요.
-favorite | 페이버릿 | 형용사 | 가장 좋아하는 | What's your favorite food? | 가장 좋아하는 음식이 뭐예요?
-encourage | 인커리지 | 동사 | 격려하다 | My teacher encouraged me. | 선생님이 저를 격려해 주셨어요.
-hurry | 허리 | 동사 | 서두르다 | Hurry up, or we'll be late. | 서둘러요, 안 그러면 늦어요.
-participate | 파티서페이트 | 동사 | 참여하다 | Ten people participated. | 열 명이 참여했어요.
-near | 니어 | 전치사 | ~ 가까이에 | Is there a bank near here? | 이 근처에 은행이 있나요?
-accurate | 애큐럿 | 형용사 | 정확한 | Is this information accurate? | 이 정보가 정확한가요?
-believe | 빌리브 | 동사 | 믿다 | I can't believe it's December. | 벌써 12월이라니 안 믿겨요.
-result | 리절트 | 명사 | 결과 | We are waiting for the results. | 우리는 결과를 기다리고 있어요.
+# 단어 | 발음 | 품사 | 뜻 | 예문 | 예문 발음 | 예문 해석   (하루에 한 줄씩, 위에서 아래로. 끝나면 처음부터 반복)
+borrow | 바로우 | 동사 | 빌리다 | Can I borrow your pen? | 캔 아이 바로우 유어 펜? | 펜 좀 빌릴 수 있을까요?
+available | 어베일러블 | 형용사 | 이용 가능한, 시간이 되는 | Are you available this afternoon? | 아 유 어베일러블 디스 애프터눈? | 오늘 오후에 시간 되세요?
+arrive | 어라이브 | 동사 | 도착하다 | The train arrives at nine. | 더 트레인 어라이브즈 앳 나인. | 기차는 9시에 도착해요.
+confirm | 컨펌 | 동사 | 확인하다, 확정하다 | Please confirm your reservation. | 플리즈 컨펌 유어 레저베이션. | 예약을 확인해 주세요.
+decide | 디사이드 | 동사 | 결정하다 | I can't decide what to eat. | 아이 캔트 디사이드 왓 투 잇. | 뭘 먹을지 못 정하겠어요.
+postpone | 포스트폰 | 동사 | 연기하다, 미루다 | We postponed the meeting. | 위 포스트폰드 더 미팅. | 우리는 회의를 연기했어요.
+quiet | 콰이엇 | 형용사 | 조용한 | This cafe is very quiet. | 디스 카페 이즈 베리 콰이엇. | 이 카페는 아주 조용해요.
+convenient | 컨비니언트 | 형용사 | 편리한 | What time is convenient for you? | 왓 타임 이즈 컨비니언트 포 유? | 몇 시가 편하세요?
+forget | 포겟 | 동사 | 잊다 | Don't forget your umbrella. | 돈트 포겟 유어 엄브렐러. | 우산 잊지 마세요.
+improve | 임프루브 | 동사 | 나아지다, 개선하다 | I want to improve my English. | 아이 원트 투 임프루브 마이 잉글리시. | 영어 실력을 키우고 싶어요.
+invite | 인바이트 | 동사 | 초대하다 | They invited us to dinner. | 데이 인바이티드 어스 투 디너. | 그들이 우리를 저녁에 초대했어요.
+deadline | 데드라인 | 명사 | 마감 기한 | The deadline is next Friday. | 더 데드라인 이즈 넥스트 프라이데이. | 마감은 다음 주 금요일이에요.
+healthy | 헬시 | 형용사 | 건강한, 건강에 좋은 | I try to eat healthy food. | 아이 트라이 투 잇 헬시 푸드. | 건강한 음식을 먹으려고 해요.
+recommend | 레커멘드 | 동사 | 추천하다 | Can you recommend a good book? | 캔 유 레커멘드 어 굿 북? | 좋은 책 추천해 주실래요?
+nervous | 너버스 | 형용사 | 긴장한, 초조한 | I was nervous before the test. | 아이 워즈 너버스 비포 더 테스트. | 시험 전에 긴장했어요.
+appointment | 어포인트먼트 | 명사 | 예약, 약속 | I have a dental appointment. | 아이 해브 어 덴틀 어포인트먼트. | 치과 예약이 있어요.
+share | 셰어 | 동사 | 나누다, 공유하다 | Let's share a dessert. | 레츠 셰어 어 디저트. | 디저트 나눠 먹어요.
+require | 리콰이어 | 동사 | 필요로 하다, 요구하다 | This job requires patience. | 디스 잡 리콰이어즈 페이션스. | 이 일은 인내심이 필요해요.
+dangerous | 데인저러스 | 형용사 | 위험한 | It's dangerous to swim here. | 잇츠 데인저러스 투 스윔 히어. | 여기서 수영하면 위험해요.
+opportunity | 아퍼튜너티 | 명사 | 기회 | It was a great opportunity. | 잇 워즈 어 그레이트 아퍼튜너티. | 정말 좋은 기회였어요.
+weather | 웨더 | 명사 | 날씨 | The weather is lovely today. | 더 웨더 이즈 러블리 투데이. | 오늘 날씨가 참 좋네요.
+affect | 어펙트 | 동사 | 영향을 미치다 | Stress can affect your sleep. | 스트레스 캔 어펙트 유어 슬립. | 스트레스는 수면에 영향을 줘요.
+repeat | 리피트 | 동사 | 반복하다 | Could you repeat that, please? | 쿠쥬 리피트 댓, 플리즈? | 다시 한번 말해 주시겠어요?
+efficient | 이피션트 | 형용사 | 효율적인 | This method is more efficient. | 디스 메서드 이즈 모어 이피션트. | 이 방법이 더 효율적이에요.
+order | 오더 | 동사 | 주문하다 | Are you ready to order? | 아 유 레디 투 오더? | 주문하시겠어요?
+suggest | 서제스트 | 동사 | 제안하다 | I suggest taking a taxi. | 아이 서제스트 테이킹 어 택시. | 택시 타는 걸 추천해요.
+heavy | 헤비 | 형용사 | 무거운, 심한 | This box is too heavy. | 디스 박스 이즈 투 헤비. | 이 상자는 너무 무거워요.
+experience | 익스피리언스 | 명사 | 경험 | It was a new experience for me. | 잇 워즈 어 뉴 익스피리언스 포 미. | 저에겐 새로운 경험이었어요.
+wait | 웨이트 | 동사 | 기다리다 | Please wait a moment. | 플리즈 웨이트 어 모먼트. | 잠시만 기다려 주세요.
+purpose | 퍼퍼스 | 명사 | 목적 | What's the purpose of your visit? | 왓츠 더 퍼퍼스 오브 유어 비짓? | 방문 목적이 무엇인가요?
+expensive | 익스펜시브 | 형용사 | 비싼 | That watch is too expensive. | 댓 워치 이즈 투 익스펜시브. | 그 시계는 너무 비싸요.
+attend | 어텐드 | 동사 | 참석하다 | Did you attend the seminar? | 디쥬 어텐드 더 세미나? | 그 세미나에 참석했나요?
+finish | 피니시 | 동사 | 끝내다 | I finished my work early. | 아이 피니시트 마이 워크 얼리. | 일을 일찍 끝냈어요.
+responsible | 리스판서블 | 형용사 | 책임이 있는 | Who is responsible for this? | 후 이즈 리스판서블 포 디스? | 이 일은 누가 담당하나요?
+tired | 타이어드 | 형용사 | 피곤한 | You look tired today. | 유 룩 타이어드 투데이. | 오늘 피곤해 보여요.
+replace | 리플레이스 | 동사 | 교체하다, 대신하다 | I need to replace the battery. | 아이 니드 투 리플레이스 더 배터리. | 배터리를 교체해야 해요.
+choose | 추즈 | 동사 | 고르다 | Choose the one you like. | 추즈 더 원 유 라이크. | 마음에 드는 걸 고르세요.
+schedule | 스케줄 | 명사 | 일정 | My schedule is full this week. | 마이 스케줄 이즈 풀 디스 위크. | 이번 주는 일정이 꽉 찼어요.
+explain | 익스플레인 | 동사 | 설명하다 | Can you explain it again? | 캔 유 익스플레인 잇 어겐? | 다시 설명해 주실래요?
+reduce | 리듀스 | 동사 | 줄이다 | We need to reduce costs. | 위 니드 투 리듀스 코스츠. | 우리는 비용을 줄여야 해요.
+delicious | 딜리셔스 | 형용사 | 맛있는 | The soup was delicious. | 더 수프 워즈 딜리셔스. | 수프가 맛있었어요.
+patient | 페이션트 | 형용사 | 참을성 있는 | Please be patient with me. | 플리즈 비 페이션트 위드 미. | 조금만 참고 기다려 주세요.
+return | 리턴 | 동사 | 돌아오다, 반납하다 | I'd like to return this shirt. | 아이드 라이크 투 리턴 디스 셔트. | 이 셔츠를 반품하고 싶어요.
+delay | 딜레이 | 명사 | 지연 | Sorry for the delay. | 쏘리 포 더 딜레이. | 늦어져서 죄송합니다.
+hungry | 헝그리 | 형용사 | 배고픈 | I'm not hungry yet. | 아임 낫 헝그리 옛. | 아직 배고프지 않아요.
+compare | 컴페어 | 동사 | 비교하다 | Compare the prices first. | 컴페어 더 프라이시즈 퍼스트. | 먼저 가격을 비교해 보세요.
+listen | 리슨 | 동사 | 듣다 | I listen to music on the bus. | 아이 리슨 투 뮤직 온 더 버스. | 버스에서 음악을 들어요.
+avoid | 어보이드 | 동사 | 피하다 | I avoid coffee at night. | 아이 어보이드 커피 앳 나이트. | 밤에는 커피를 피해요.
+useful | 유스풀 | 형용사 | 유용한 | This app is really useful. | 디스 앱 이즈 리얼리 유스풀. | 이 앱은 정말 유용해요.
+expect | 익스펙트 | 동사 | 예상하다, 기대하다 | I didn't expect to see you. | 아이 디든트 익스펙트 투 시 유. | 당신을 볼 줄 몰랐어요.
+travel | 트래블 | 동사 | 여행하다 | She loves to travel alone. | 쉬 러브즈 투 트래블 얼론. | 그 사람은 혼자 여행하는 걸 좋아해요.
+increase | 인크리스 | 동사 | 증가하다, 늘리다 | Sales increased last month. | 세일즈 인크리스트 라스트 먼스. | 지난달에 매출이 늘었어요.
+worry | 워리 | 동사 | 걱정하다 | Don't worry about it. | 돈트 워리 어바웃 잇. | 그건 걱정하지 마세요.
+familiar | 퍼밀리어 | 형용사 | 익숙한, 친숙한 | Your name sounds familiar. | 유어 네임 사운즈 퍼밀리어. | 성함이 낯익네요.
+clean | 클린 | 형용사 | 깨끗한 | The hotel room was clean. | 더 호텔 룸 워즈 클린. | 호텔 방이 깨끗했어요.
+manage | 매니지 | 동사 | 관리하다, 해내다 | I managed to finish on time. | 아이 매니지드 투 피니시 온 타임. | 겨우 제시간에 끝냈어요.
+help | 헬프 | 동사 | 돕다 | Could you help me for a second? | 쿠쥬 헬프 미 포 어 세컨드? | 잠깐 도와주실래요?
+prefer | 프리퍼 | 동사 | 더 좋아하다 | I prefer tea to coffee. | 아이 프리퍼 티 투 커피. | 커피보다 차를 더 좋아해요.
+early | 얼리 | 부사 | 일찍 | I woke up early this morning. | 아이 워크 업 얼리 디스 모닝. | 오늘 아침에 일찍 일어났어요.
+necessary | 네서세리 | 형용사 | 필요한 | Is it necessary to book? | 이즈 잇 네서세리 투 북? | 예약이 꼭 필요한가요?
+neighbor | 네이버 | 명사 | 이웃 | My neighbor has two dogs. | 마이 네이버 해즈 투 도그즈. | 제 이웃은 개를 두 마리 키워요.
+provide | 프로바이드 | 동사 | 제공하다 | The hotel provides breakfast. | 더 호텔 프로바이즈 브렉퍼스트. | 그 호텔은 아침을 제공해요.
+remember | 리멤버 | 동사 | 기억하다 | I can't remember his name. | 아이 캔트 리멤버 히즈 네임. | 그 남자 이름이 기억 안 나요.
+solution | 설루션 | 명사 | 해결책 | We found a simple solution. | 위 파운드 어 심플 설루션. | 간단한 해결책을 찾았어요.
+busy | 비지 | 형용사 | 바쁜 | Are you busy right now? | 아 유 비지 라이트 나우? | 지금 바쁘세요?
+contact | 칸택트 | 동사 | 연락하다 | Contact me by email. | 칸택트 미 바이 이메일. | 이메일로 연락 주세요.
+weekend | 위켄드 | 명사 | 주말 | How was your weekend? | 하우 워즈 유어 위켄드? | 주말 어떻게 보냈어요?
+realize | 리얼라이즈 | 동사 | 깨닫다 | I realized my mistake. | 아이 리얼라이즈드 마이 미스테이크. | 제 실수를 깨달았어요.
+famous | 페이머스 | 형용사 | 유명한 | This town is famous for its bread. | 디스 타운 이즈 페이머스 포 잇츠 브레드. | 이 마을은 빵으로 유명해요.
+attach | 어태치 | 동사 | 첨부하다, 붙이다 | I attached the file. | 아이 어태치트 더 파일. | 파일을 첨부했습니다.
+practice | 프랙티스 | 동사 | 연습하다 | I practice English every day. | 아이 프랙티스 잉글리시 에브리 데이. | 매일 영어를 연습해요.
+consider | 컨시더 | 동사 | 고려하다 | Please consider our offer. | 플리즈 컨시더 아워 오퍼. | 저희 제안을 고려해 주세요.
+lose | 루즈 | 동사 | 잃어버리다, 지다 | I lost my wallet yesterday. | 아이 로스트 마이 월렛 예스터데이. | 어제 지갑을 잃어버렸어요.
+specific | 스퍼시픽 | 형용사 | 구체적인 | Can you be more specific? | 캔 유 비 모어 스퍼시픽? | 좀 더 구체적으로 말해 주실래요?
+careful | 케어풀 | 형용사 | 조심하는 | Be careful on the stairs. | 비 케어풀 온 더 스테어즈. | 계단에서 조심하세요.
+complain | 컴플레인 | 동사 | 불평하다 | He never complains about work. | 히 네버 컴플레인즈 어바웃 워크. | 그 남자는 일 불평을 절대 안 해요.
+answer | 앤서 | 동사 | 대답하다 | Nobody answered the phone. | 노바디 앤서드 더 폰. | 아무도 전화를 안 받았어요.
+agree | 어그리 | 동사 | 동의하다 | I agree with you. | 아이 어그리 위드 유. | 당신 말에 동의해요.
+problem | 프라블럼 | 명사 | 문제 | There's a small problem. | 데어즈 어 스몰 프라블럼. | 작은 문제가 있어요.
+achieve | 어치브 | 동사 | 달성하다, 이루다 | She achieved her goal. | 쉬 어치브드 허 골. | 그 사람은 목표를 이뤘어요.
+cancel | 캔슬 | 동사 | 취소하다 | I'd like to cancel my order. | 아이드 라이크 투 캔슬 마이 오더. | 주문을 취소하고 싶어요.
+various | 베리어스 | 형용사 | 다양한 | They sell various kinds of tea. | 데이 셀 베리어스 카인즈 오브 티. | 그곳은 여러 종류의 차를 팔아요.
+comfortable | 컴퍼터블 | 형용사 | 편안한 | These shoes are comfortable. | 디즈 슈즈 아 컴퍼터블. | 이 신발은 편해요.
+approve | 어프루브 | 동사 | 승인하다 | My boss approved the plan. | 마이 보스 어프루브드 더 플랜. | 상사가 그 계획을 승인했어요.
+visit | 비짓 | 동사 | 방문하다 | I visit my parents on Sundays. | 아이 비짓 마이 페어런츠 온 선데이즈. | 일요일마다 부모님을 찾아봬요.
+remind | 리마인드 | 동사 | 상기시키다 | Remind me to call him. | 리마인드 미 투 콜 힘. | 그 남자에게 전화하라고 알려 줘요.
+crowded | 크라우디드 | 형용사 | 붐비는 | The subway was crowded. | 더 서브웨이 워즈 크라우디드. | 지하철이 붐볐어요.
+prevent | 프리벤트 | 동사 | 막다, 예방하다 | Masks help prevent colds. | 매스크스 헬프 프리벤트 콜즈. | 마스크는 감기 예방에 도움이 돼요.
+save | 세이브 | 동사 | 저축하다, 아끼다 | This will save us time. | 디스 윌 세이브 어스 타임. | 이러면 시간이 절약될 거예요.
+opinion | 어피니언 | 명사 | 의견 | What's your opinion on this? | 왓츠 유어 어피니언 온 디스? | 이것에 대한 의견은 어떠세요?
+fix | 픽스 | 동사 | 고치다 | Can you fix this computer? | 캔 유 픽스 디스 컴퓨터? | 이 컴퓨터 고칠 수 있어요?
+temporary | 템퍼레리 | 형용사 | 일시적인, 임시의 | This is a temporary solution. | 디스 이즈 어 템퍼레리 설루션. | 이건 임시 해결책이에요.
+favorite | 페이버릿 | 형용사 | 가장 좋아하는 | What's your favorite food? | 왓츠 유어 페이버릿 푸드? | 가장 좋아하는 음식이 뭐예요?
+encourage | 인커리지 | 동사 | 격려하다 | My teacher encouraged me. | 마이 티처 인커리지드 미. | 선생님이 저를 격려해 주셨어요.
+hurry | 허리 | 동사 | 서두르다 | Hurry up, or we'll be late. | 허리 업, 오어 윌 비 레이트. | 서둘러요, 안 그러면 늦어요.
+participate | 파티서페이트 | 동사 | 참여하다 | Ten people participated. | 텐 피플 파티서페이티드. | 열 명이 참여했어요.
+near | 니어 | 전치사 | ~ 가까이에 | Is there a bank near here? | 이즈 데어 어 뱅크 니어 히어? | 이 근처에 은행이 있나요?
+accurate | 애큐럿 | 형용사 | 정확한 | Is this information accurate? | 이즈 디스 인포메이션 애큐럿? | 이 정보가 정확한가요?
+believe | 빌리브 | 동사 | 믿다 | I can't believe it's December. | 아이 캔트 빌리브 잇츠 디셈버. | 벌써 12월이라니 안 믿겨요.
+result | 리절트 | 명사 | 결과 | We are waiting for the results. | 위 아 웨이팅 포 더 리절츠. | 우리는 결과를 기다리고 있어요.

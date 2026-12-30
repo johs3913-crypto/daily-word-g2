@@ -7,8 +7,8 @@ export function parseWords(text) {
   return text.split(/\r?\n/)
     .filter((l) => l.trim() && !l.startsWith('#'))
     .map((l) => {
-      const [word, pron, pos, meaning, example, translation] = l.split('|').map((s) => s.trim());
-      return { word, pron, pos, meaning, example, translation };
+      const [word, pron, pos, meaning, example, examplePron, translation] = l.split('|').map((s) => s.trim());
+      return { word, pron, pos, meaning, example, examplePron, translation };
     });
 }
 
@@ -33,6 +33,6 @@ export function widgetData(words, day) {
     word: w.word,
     pron: `[${w.pron}]`,
     meaning: `(${w.pos}) ${w.meaning}`,
-    example: `${w.example}\n${w.translation}`,
+    example: `${w.example}\n[${w.examplePron}]\n${w.translation}`,
   };
 }

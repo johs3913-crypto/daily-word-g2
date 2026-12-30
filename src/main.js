@@ -24,6 +24,7 @@ function renderPhone() {
         el('p', 'pron', `[${w.pron}]`),
         el('p', 'meaning', `(${w.pos}) ${w.meaning}`),
         el('p', 'example', w.example),
+        el('p', 'pron', `[${w.examplePron}]`),
         el('p', 'translation', w.translation),
       );
       return card;

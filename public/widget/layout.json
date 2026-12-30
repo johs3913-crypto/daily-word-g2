@@ -6,7 +6,7 @@
         "containerID": 1,
         "containerName": "title",
         "xPosition": 16,
-        "yPosition": 8,
+        "yPosition": 4,
         "width": 320,
         "height": 28,
         "content": ""
@@ -15,7 +15,7 @@
         "containerID": 2,
         "containerName": "word",
         "xPosition": 16,
-        "yPosition": 46,
+        "yPosition": 34,
         "width": 320,
         "height": 28,
         "content": ""
@@ -24,7 +24,7 @@
         "containerID": 3,
         "containerName": "pron",
         "xPosition": 16,
-        "yPosition": 74,
+        "yPosition": 62,
         "width": 320,
         "height": 28,
         "content": ""
@@ -33,7 +33,7 @@
         "containerID": 4,
         "containerName": "meaning",
         "xPosition": 16,
-        "yPosition": 102,
+        "yPosition": 90,
         "width": 320,
         "height": 56,
         "content": ""
@@ -42,9 +42,9 @@
         "containerID": 5,
         "containerName": "example",
         "xPosition": 16,
-        "yPosition": 168,
+        "yPosition": 148,
         "width": 320,
-        "height": 112,
+        "height": 140,
         "content": ""
       }
     ],
@@ -57,7 +57,7 @@
         "containerID": 1,
         "containerName": "title",
         "xPosition": 24,
-        "yPosition": 8,
+        "yPosition": 4,
         "width": 528,
         "height": 28,
         "content": ""
@@ -66,7 +66,7 @@
         "containerID": 2,
         "containerName": "word",
         "xPosition": 24,
-        "yPosition": 46,
+        "yPosition": 34,
         "width": 528,
         "height": 28,
         "content": ""
@@ -75,7 +75,7 @@
         "containerID": 3,
         "containerName": "pron",
         "xPosition": 24,
-        "yPosition": 74,
+        "yPosition": 62,
         "width": 528,
         "height": 28,
         "content": ""
@@ -84,7 +84,7 @@
         "containerID": 4,
         "containerName": "meaning",
         "xPosition": 24,
-        "yPosition": 102,
+        "yPosition": 90,
         "width": 528,
         "height": 56,
         "content": ""
@@ -93,9 +93,9 @@
         "containerID": 5,
         "containerName": "example",
         "xPosition": 24,
-        "yPosition": 168,
+        "yPosition": 148,
         "width": 528,
-        "height": 112,
+        "height": 140,
         "content": ""
       }
     ],
