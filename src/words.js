@@ -7,8 +7,8 @@ export function parseWords(text) {
   return text.split(/\r?\n/)
     .filter((l) => l.trim() && !l.startsWith('#'))
     .map((l) => {
-      const [word, pos, meaning, example, translation] = l.split('|').map((s) => s.trim());
-      return { word, pos, meaning, example, translation };
+      const [word, pron, pos, meaning, example, translation] = l.split('|').map((s) => s.trim());
+      return { word, pron, pos, meaning, example, translation };
     });
 }
 
@@ -31,7 +31,8 @@ export function widgetData(words, day) {
   return {
     title: `오늘의 단어 · ${dateLabel(day)}`,
     word: w.word,
-    meaning: `[${w.pos}] ${w.meaning}`,
+    pron: `[${w.pron}]`,
+    meaning: `(${w.pos}) ${w.meaning}`,
     example: `${w.example}\n${w.translation}`,
   };
 }

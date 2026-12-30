@@ -21,7 +21,8 @@ function renderPhone() {
       card.append(
         el('p', 'date', i ? dateLabel(today - i) : `오늘 · ${dateLabel(today)}`),
         el('h2', '', w.word),
-        el('p', 'meaning', `[${w.pos}] ${w.meaning}`),
+        el('p', 'pron', `[${w.pron}]`),
+        el('p', 'meaning', `(${w.pos}) ${w.meaning}`),
         el('p', 'example', w.example),
         el('p', 'translation', w.translation),
       );
@@ -40,7 +41,7 @@ async function startGlasses() {
   const content = () => {
     const d = widgetData(words, dayNumber() - back);
     const title = back ? d.title.replace('오늘의 단어', '지난 단어') : d.title;
-    return `${title}\n\n${d.word}\n${d.meaning}\n\n${d.example}`;
+    return `${title}\n\n${d.word}\n${d.pron}\n${d.meaning}\n\n${d.example}`;
   };
   const box = { containerID: 1, containerName: 'word' };
   const draw = () => send(() => bridge.textContainerUpgrade({ ...box, content: content() }));

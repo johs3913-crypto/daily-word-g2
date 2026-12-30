@@ -12,6 +12,7 @@
     "responseMap": {
       "title": "$.title",
       "word": "$.word",
+      "pron": "$.pron",
       "meaning": "$.meaning",
       "example": "$.example"
     }
@@ -21,13 +22,15 @@
     "response": {
       "title": "오늘의 단어",
       "word": "borrow",
-      "meaning": "[동사] 빌리다",
+      "pron": "[바로우]",
+      "meaning": "(동사) 빌리다",
       "example": "Can I borrow your pen?"
     }
   },
   "bindings": {
     "title": { "from": "data.title" },
     "word": { "from": "data.word" },
+    "pron": { "from": "data.pron" },
     "meaning": { "from": "data.meaning" },
     "example": { "from": "data.example" }
   }
